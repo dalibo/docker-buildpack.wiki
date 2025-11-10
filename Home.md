@@ -4,7 +4,7 @@ Welcome to the docker-buildpack wiki!
 
 - alpine:
 - bookworm: temboard
-- bullseye: temboard
+- bullseye: temboard, dramatiq-pg
 - centos6: ldap2pg
 - centos7: ldap2pg
 - jammy: temboard
